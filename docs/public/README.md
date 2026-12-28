@@ -1,11 +1,10 @@
 # Public documentation
 
-- [Getting started (English)](../../README.md)
-- [Inicio rápido (español)](../../README_es.md)
-- [CDS read metadata](../cds-read-002.md)
-- [Physical metadata provider](../cds-read-003.md)
-- [LIST/GET](../listget-001.md)
-- [SQL providers](../sql-providers-java-002.md)
+- [Getting started (English)](en/getting-started/getting-started.md)
+- [Inicio rápido (español)](es/getting-started/getting-started.md)
+- [Scalar dictionary](en/dictionary/dictionary.md)
+- [Read metadata and LIST/GET](en/metadata/read-metadata.md)
+- [Optional SQL providers](en/providers/sql.md)
 - [Dictionary HTTP demonstration](../../demo/README.md)
 - [Engineering documentation](../README.md)
 
