@@ -18,4 +18,7 @@
 - [Historical conformance](docs/conformance.md)
 - [Repository instructions](AGENTS.md)
 
+- [Contributing](CONTRIBUTING.md)
+- [Changelog](CHANGELOG.md)
+
 Do not infer runtime parity or current conformance from historical reports. The dictionary HTTP demo is non-normative.

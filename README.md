@@ -69,6 +69,10 @@ ValidationResult result = catalog.validate("finance.amount", "1.2300");
 
 ## Documentation
 
+- [Architecture overview](docs/architecture/README.md)
+- [Contributing](CONTRIBUTING.md)
+- [Changelog](CHANGELOG.md)
+
 - [Getting started](docs/public/en/getting-started/getting-started.md)
 - [Public documentation](docs/public/README.md)
 - [Engineering documentation](docs/README.md)

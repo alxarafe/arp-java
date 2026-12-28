@@ -1,5 +1,8 @@
 # Engineering documentation
 
+- [Contributing](../CONTRIBUTING.md)
+- [Changelog](../CHANGELOG.md)
+
 - [Public documentation](public/README.md)
 - [Architecture overview](architecture/README.md) and [dictionary architecture](architecture.md)
 - [Quality and conformance evidence](qa/README.md)
