@@ -1,0 +1,24 @@
+# ARP Java
+
+> Java implementation of selected ARP contracts: dictionary, CDS read metadata and storage-neutral LIST/GET.
+
+- [README](README.md)
+- [Spanish README](README_es.md)
+- [Public documentation](docs/public/README.md)
+- [Getting started](docs/public/en/getting-started/getting-started.md)
+- [Scalar dictionary](docs/public/en/dictionary/dictionary.md)
+- [Read metadata](docs/public/en/metadata/read-metadata.md)
+- [Optional SQL providers](docs/public/en/providers/sql.md)
+- [Engineering documentation](docs/README.md)
+- [Architecture overview](docs/architecture/README.md)
+- [Quality and conformance evidence](docs/qa/README.md)
+- [Contract pin](contract.ref)
+- [LIST/GET contract pin](listget-contract.ref)
+- [SQL providers](docs/sql-providers-java-002.md)
+- [Historical conformance](docs/conformance.md)
+- [Repository instructions](AGENTS.md)
+
+- [Contributing](CONTRIBUTING.md)
+- [Changelog](CHANGELOG.md)
+
+Do not infer runtime parity or current conformance from historical reports. The dictionary HTTP demo is non-normative.
