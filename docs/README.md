@@ -1,7 +1,8 @@
 # Engineering documentation
 
 - [Public documentation](public/README.md)
-- [Architecture](architecture.md)
+- [Architecture overview](architecture/README.md) and [dictionary architecture](architecture.md)
+- [Quality and conformance evidence](qa/README.md)
 - [CDS read resolution](cds-read-002.md)
 - [Physical metadata provider](cds-read-003.md) and [audit](cds-read-003-audit.md)
 - [LIST/GET](listget-001.md) and [review](listget-001-review.md)
